@@ -1,0 +1,9 @@
+{
+  "name": "my-mod",
+  "version": "0.1.0",
+  "title": "My mod",
+  "author": "Iam",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"],
+  "description": "The mod adding no nothing to the game"
+}
