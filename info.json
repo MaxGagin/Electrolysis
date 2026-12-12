@@ -1,9 +1,9 @@
 {
-  "name": "my-mod",
+  "name": "electrolysis",
   "version": "0.1.0",
-  "title": "My mod",
-  "author": "Iam",
+  "title": "Electrolysis",
+  "author": "Max_Gagin, Vp74pro",
   "factorio_version": "2.1",
   "dependencies": ["base >= 2.1"],
-  "description": "The mod adding no nothing to the game"
+  "description": "The mod adding electrolysis to the game."
 }
